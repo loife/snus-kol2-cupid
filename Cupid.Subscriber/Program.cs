@@ -157,7 +157,7 @@ while (true)
     if (command.StartsWith("/unblock ", StringComparison.OrdinalIgnoreCase))
     {
         var usernameToBlock = command.Split(' ', 2)[1].Trim();
-        await connection.InvokeAsync<string>("UnBlockUser", usernameToBlock);
+        await connection.InvokeAsync("UnBlockUser", usernameToBlock);
         
         continue;
     }
